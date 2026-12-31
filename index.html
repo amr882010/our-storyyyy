@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10172d">
+
+<title>Our Story ❤️</title>
+<meta name="description" content="A little surprise made with love ✨">
+
+<!-- WhatsApp and Social Media Preview -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Our Story">
+<meta property="og:title" content="Our Story ❤️">
+<meta property="og:description" content="حكاية صغيرة مليانة ذكريات وتفاصيل حلوة ✨">
+<meta property="og:url" content="https://amr882010.github.io/our-storyyy/">
+<meta property="og:image" content="https://raw.githubusercontent.com/amr882010/our-storyyyy/main/photo1.jpg">
+<meta property="og:image:alt" content="Our Story ❤️">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Our Story ❤️">
+<meta name="twitter:description" content="A little surprise made with love ✨">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/amr882010/our-storyyyy/main/photo1.jpg">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@400;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#10172d;color:white;font-family:'Cairo',sans-serif;overflow:hidden}
+button{font-family:inherit;cursor:pointer}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(1px 1px at 20% 30%,#fff 98%,transparent),radial-gradient(1px 1px at 70% 20%,#e5d09c 98%,transparent),radial-gradient(2px 2px at 50% 80%,#fff 98%,transparent);background-size:220px 220px;opacity:.5}
+.page{position:fixed;inset:0;z-index:1;display:none;overflow-y:auto;overflow-x:hidden;align-items:center;justify-content:center;flex-direction:column;padding:75px 20px 100px;animation:pageIn .65s ease}
+.page.active{display:flex}
+@keyframes pageIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.page-inner{width:100%;max-width:850px;text-align:center;margin:auto;position:relative;z-index:2}
+.eyebrow{color:#d9b978;letter-spacing:4px;font-size:12px}
+h1{font-family:'Amiri',serif;font-size:clamp(42px,9vw,78px);font-weight:400;line-height:1.4;margin-top:25px}
+h1 span{color:#d9b978}
+h2{font-family:'Amiri',serif;font-size:clamp(30px,7vw,44px);font-weight:400;color:#f2dfbb;margin-bottom:20px}
+h3{font-family:'Amiri',serif}
+p{color:#c5c8d1;line-height:2.2}
+.line{width:65px;height:1px;background:#d9b978;margin:25px auto}
+.main-btn{margin-top:25px;padding:13px 35px;border:1px solid #d9b978;border-radius:40px;background:transparent;color:#f5dfb3;transition:.3s;font-size:14px}
+.main-btn:hover{background:#d9b978;color:#10172d}
+.secondary-btn{padding:10px 25px;border:1px solid #d9b97877;border-radius:30px;background:#ffffff08;color:#f2dfbb;font-size:13px}
+.page-nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;align-items:center;justify-content:center;gap:12px;padding:13px 15px;background:linear-gradient(transparent,#0c1224 35%)}
+.page-nav button{border:1px solid #d9b97888;border-radius:30px;padding:9px 22px;color:#f2dfbb;background:#17223b}
+.page-nav button:disabled{opacity:.25;cursor:default}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:#ffffff12;z-index:40}
+.progress-fill{height:100%;width:0;background:#d9b978;transition:width .5s}
+.page-number{position:fixed;top:17px;left:20px;z-index:40;color:#d9b978;font-size:11px;letter-spacing:2px}
+.hero{background:radial-gradient(ellipse at center,#293655,#10172d 70%);text-align:center}
+.message{max-width:650px;margin:auto;padding:35px;border:1px solid #d9b97855;border-radius:18px;background:#ffffff08;line-height:2.2}
+.message h3{font-size:30px;color:#e5c991}
+.message p{margin-top:15px}
+.counter{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:35px}
+.box{width:110px;padding:20px 10px;border:1px solid #d9b97866;border-radius:14px;background:#ffffff08}
+.box strong{display:block;color:#d9b978;font-size:30px}
+.box small{color:#c5c8d1}
+.cinema-page{background:radial-gradient(ellipse at center,#34251c,#17120f 75%)}
+.cinema-heading{margin-bottom:25px}
+.cinema-heading p{color:#d0c0a2}
+.film-stage{width:min(850px,100%);position:relative;padding:50px 0;margin:15px auto}
+.film-strip{height:25px;width:100%;position:absolute;left:0;background:#17120f;border-top:2px solid #8b714d;border-bottom:2px solid #8b714d;display:flex;justify-content:space-around;align-items:center;z-index:5}
+.film-strip.top{top:0}.film-strip.bottom{bottom:0}
+.film-hole{width:15px;height:12px;border-radius:2px;background:#c9b58f;box-shadow:inset 0 1px 3px #0008}
+.film-frame{width:100%;height:min(55vh,440px);min-height:250px;background:#080808;border-left:12px solid #17120f;border-right:12px solid #17120f;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;box-shadow:0 15px 50px #0009}
+.film-frame img,.film-frame video{width:100%;height:100%;object-fit:contain;animation:filmAppear .7s ease}
+@keyframes filmAppear{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.film-placeholder{width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(ellipse at center,#665039,#211912 75%);color:#f0d7a6}
+.film-placeholder span{font-size:40px;margin-bottom:15px}
+.film-placeholder small{color:#d2b98c}
+.film-caption{font-family:'Amiri',serif;font-size:23px;color:#f2dfbb;margin-top:18px}
+.film-count{font-size:12px;color:#a99a80;margin-top:5px}
+.film-controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.film-controls button{padding:10px 24px;border:1px solid #d9b97888;background:#ffffff08;color:#f2dfbb;border-radius:30px}
+.book-intro{background:radial-gradient(ellipse at 50% 45%,#8a6541,#4a3426 45%,#241910 100%);color:#f5e6cb}
+.book-intro p{color:#e2cba7}
+.closed-book-wrap{perspective:1300px;width:270px;height:370px;margin:45px auto 20px;position:relative;filter:drop-shadow(15px 25px 18px #100a06aa)}
+.closed-book{position:absolute;inset:0;border-radius:8px 15px 15px 8px;background:linear-gradient(90deg,#28170e 0%,#70472b 5%,#986b40 12%,#684126 100%);border:3px solid #bd9661;box-shadow:inset 0 0 25px #28160c,inset 4px 0 8px #e7bd7c55,8px 8px 0 #c8aa7d,12px 12px 0 #84623e,17px 18px 30px #0008;transform:rotateY(-9deg);transition:transform 1s;cursor:pointer}
+.closed-book:hover{transform:rotateY(-18deg) translateY(-5px)}
+.closed-book:before{content:"";position:absolute;left:12px;right:12px;top:15px;bottom:15px;border:1px solid #d9b97888;border-radius:5px}
+.book-cover-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#f1d7a8;text-align:center;padding:25px}
+.book-cover-content .ornament{font-size:38px;color:#d9b978;margin-bottom:20px}
+.book-cover-content h2{font-size:35px;margin:0;color:#f2dfbb}
+.book-cover-content p{font-family:'Amiri';margin-top:15px;color:#e2cba7}
+.book-open-hint{font-size:13px;color:#f3dfbd;margin-top:15px;animation:hint 2s infinite}
+@keyframes hint{50%{opacity:.4}}
+.album-page-screen{background:radial-gradient(ellipse at 50% 45%,#8b6948,#4a3427 65%,#211710)}
+.album-heading{margin-bottom:15px}
+.album-heading p{color:#e3c9a5}
+.album-scene{width:min(850px,100%);perspective:1600px;position:relative;margin:15px auto;padding:10px 0 25px}
+.album-shadow{position:absolute;bottom:5px;left:8%;width:84%;height:35px;background:#0009;filter:blur(18px);border-radius:50%}
+.album-book{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:480px;padding:8px;border-radius:5px;background:linear-gradient(90deg,#392719,#92704a 4%,#4b3522 8%,#a17b4e 50%,#4b3522 92%,#92704a 96%,#392719);box-shadow:0 30px 50px #0009;transform:rotateX(2deg)}
+.album-sheet{position:relative;min-width:0;padding:22px 16px;overflow:hidden;background:radial-gradient(ellipse at 20% 20%,#fff9e8aa,transparent 55%),repeating-linear-gradient(0deg,#00000003 0px,#00000003 1px,transparent 2px,transparent 5px),linear-gradient(110deg,#d9c6a3,#f5e8cc 25%,#e9d9ba 75%,#d6c19b);color:#745638;box-shadow:inset 0 0 20px #785b3620}
+.album-sheet:first-child{border-radius:3px 0 0 3px;box-shadow:inset -20px 0 25px -20px #47331f99}
+.album-sheet:last-child{border-radius:0 3px 3px 0;box-shadow:inset 20px 0 25px -20px #47331f99}
+.album-spine{position:absolute;z-index:4;top:0;bottom:0;left:50%;width:17px;transform:translateX(-50%);background:linear-gradient(90deg,#4a321f,#9c7547 20%,#d1b17b 45%,#8a653c 65%,#3c281a);box-shadow:0 0 15px #30201699}
+.album-sheet h3{color:#745638;font-size:22px;margin-bottom:13px}
+.album-photo{position:relative;background:#fffaf0;padding:7px 7px 26px;border:1px solid #d4c5a9;box-shadow:0 7px 12px #4a352433;margin:12px auto;width:90%;transform:rotate(-2deg);cursor:pointer}
+.album-photo:nth-of-type(even){transform:rotate(2deg)}
+.album-photo img,.album-photo .placeholder{width:100%;height:125px;object-fit:cover;display:flex;align-items:center;justify-content:center;background:#c9b99e;color:#77654c;font-size:12px}
+.album-photo video{width:100%;height:125px;object-fit:cover}
+.album-caption{position:absolute;bottom:3px;left:0;right:0;color:#59432c;font-family:'Amiri',serif;font-size:15px;text-align:center}
+.album-note{font-family:'Amiri',serif;color:#866744;font-size:17px;line-height:1.8;margin-top:15px}
+.album-date{color:#90734e;font-size:11px;margin-top:10px}
+.album-controls{display:flex;justify-content:center;gap:15px;margin-top:20px}
+.album-controls button{padding:10px 22px;border:1px solid #e0c69a;border-radius:30px;background:#35251b;color:#f2dfbb}
+.album-controls button:disabled{opacity:.3}
+.album-page-number{color:#f0d7a6;font-size:12px;margin-top:12px}
+.album-viewer{display:none;position:fixed;inset:0;z-index:70;background:#050810ed;justify-content:center;align-items:center;padding:20px}
+.album-viewer.active{display:flex}
+.viewer-content{max-width:650px;width:100%;text-align:center}
+.viewer-content img,.viewer-content video{max-width:100%;max-height:70vh;border:8px solid #e9dfcb;box-shadow:0 15px 60px #000}
+.viewer-caption{color:#f2dfbb;font-family:'Amiri',serif;font-size:24px;margin-top:15px}
+.map-page{background:radial-gradient(ellipse at center,#192e50,#080e20 85%)}
+.space-map{width:min(700px,100%);height:470px;position:relative;margin:25px auto;border-radius:25px;overflow:hidden;background:radial-gradient(1px 1px at 20% 30%,white 98%,transparent),radial-gradient(2px 2px at 80% 20%,#e6d09c 98%,transparent),radial-gradient(1px 1px at 40% 70%,white 98%,transparent),radial-gradient(2px 2px at 60% 50%,#fff 98%,transparent),radial-gradient(ellipse at center,#142b4a,#080e20 80%);background-size:150px 150px,190px 190px,120px 120px,200px 200px,100% 100%;border:1px solid #d9b97833;box-shadow:inset 0 0 50px #0008,0 15px 40px #0005}
+.space-map:before{content:"";position:absolute;inset:10%;border:1px solid #d9b97822;border-radius:50%;transform:rotate(-25deg) scaleY(.5)}
+.space-map:after{content:"";position:absolute;inset:18%;border:1px solid #d9b97822;border-radius:50%;transform:rotate(30deg) scaleY(.45)}
+.space-star{position:absolute;z-index:3;width:25px;height:25px;border:1px solid #f2d89e;border-radius:50%;background:radial-gradient(circle,#fff7d8 0%,#e8c477 20%,#9a713c 55%,transparent 75%);box-shadow:0 0 12px #f4d28a,0 0 30px #d9b97888;cursor:pointer;transition:.3s}
+.space-star:before{content:"";position:absolute;inset:-8px;border:1px solid #d9b97855;transform:rotate(45deg) scale(.6)}
+.space-star:hover{transform:scale(1.5)}
+.space-label{position:absolute;z-index:3;color:#d8c49e;font-size:11px;white-space:nowrap;transform:translateX(50%)}
+.map-detail{min-height:75px;max-width:500px;margin:10px auto 0;padding:15px;border:1px solid #d9b97855;border-radius:14px;background:#ffffff08;color:#f2dfbb;line-height:2}
+.hearts-grid{max-width:620px;margin:35px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.heart-card{min-height:150px;border:1px solid #d9b97855;background:#ffffff08;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px;transition:.3s;cursor:pointer}
+.heart-card:hover{transform:translateY(-5px);background:#ffffff15}
+.heart-icon{font-size:48px;transition:.4s}
+.heart-card.opened .heart-icon{transform:scale(1.2)}
+.heart-card span:last-of-type{font-size:12px;color:#e7d7b5;margin-top:10px}
+.heart-message{display:none;margin-top:12px;color:#f5dfb3;font-size:13px;line-height:2}
+.heart-card.opened .heart-message{display:block}
+#letterPage{background:radial-gradient(ellipse at 50% 0%,#263b62 0,#10192e 45%,#080d19 100%)}
+#letterPage .page-inner{max-width:1000px}
+#letterPage .letters{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:35px 0}
+#letterPage .letter-envelope{width:220px;height:155px;border:1px solid #e7c98b;background:linear-gradient(145deg,#d9b77c,#9c7148);color:#38291d;border-radius:8px;box-shadow:0 15px 30px #0005;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;transition:.3s}
+#letterPage .letter-envelope:hover{transform:translateY(-10px) rotate(-2deg)}
+#letterPage .letter-envelope b{font-size:40px}
+#letterPage .letter-hint{color:#b9c6dc;line-height:1.9}
+#letterPage .letter-modal{display:none;position:fixed;inset:0;background:#020611d9;z-index:75;align-items:center;justify-content:center;padding:20px}
+#letterPage .letter-modal.show{display:flex}
+#letterPage .letter-paper{position:relative;background:#f1e8d5;color:#34291f;padding:42px 28px;border-radius:8px;max-width:480px;width:100%;box-shadow:0 20px 80px #0009}
+#letterPage .letter-paper h3{font-size:27px;color:#594532;margin:12px 0}
+#letterPage .letter-paper p{line-height:2;color:#594c3e}
+#letterPage .letter-tiny{font-size:12px;letter-spacing:3px;color:#927d5c}
+#letterPage .letter-close{position:absolute;top:8px;left:12px;border:0;background:none;color:#5b4b3b;font-size:28px}
+.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;max-width:850px;margin:30px auto}
+.wish{border:1px solid #d9b97855;background:#ffffff08;padding:25px 12px;border-radius:15px;color:#e7d7b5;line-height:2}
+.wish span{font-size:28px;display:block;margin-bottom:8px}
+.end-page{background:radial-gradient(circle,#273655,#10172d 75%)}
+.end-page h2{font-size:45px}
+.surprise{position:fixed;inset:0;background:#080d1cf5;z-index:80;display:none;align-items:center;justify-content:center;padding:20px;text-align:center}
+.surprise.active{display:flex;animation:pageIn .8s}
+.surprise-card{max-width:600px;width:100%;padding:35px 20px;border:1px solid #d9b97888;border-radius:20px;background:linear-gradient(145deg,#263451,#11192c);box-shadow:0 0 70px #d9b97818}
+.close-btn{margin-top:25px;background:transparent;color:#d9b978;border:1px solid #d9b978;border-radius:30px;padding:10px 30px}
+.fireworks{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#f5d58f;box-shadow:0 0 12px 3px #f5d58f;animation:pop 1.4s ease-out forwards}
+@keyframes pop{0%{transform:scale(.2);opacity:1}100%{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+@media(max-width:650px){
+.page{padding:65px 15px 90px}.message{padding:25px 18px}.box{width:85px;padding:15px 5px}.box strong{font-size:25px}
+.film-stage{padding:38px 0}.film-strip{height:20px}.film-hole{width:12px;height:9px}.film-frame{height:40vh;min-height:220px;border-width:8px}.film-caption{font-size:19px}
+.closed-book-wrap{width:230px;height:320px}.album-book{min-height:365px;padding:5px}.album-sheet{padding:14px 7px}.album-sheet h3{font-size:16px}
+.album-photo{width:95%;padding:5px 5px 20px;margin:9px auto}.album-photo img,.album-photo .placeholder,.album-photo video{height:90px}
+.album-caption{font-size:12px}.album-note{font-size:12px}.album-spine{width:12px}
+.hearts-grid{grid-template-columns:repeat(2,1fr);gap:12px}.heart-card{min-height:135px}.wishes{grid-template-columns:1fr}.space-map{height:390px}
+.end-page h2{font-size:35px}#letterPage .letters{padding:25px 0}#letterPage .letter-envelope{width:100%;max-width:280px}
+}
+@media(max-width:390px){.album-book{min-height:330px}.album-sheet{padding:10px 5px}.album-photo img,.album-photo .placeholder,.album-photo video{height:75px}.album-note{font-size:11px}.page-nav button{padding:8px 17px}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+<div class="page-number" id="pageNumber">01 / 11</div>
+
+<section class="page hero active" id="home">
+ <div class="page-inner">
+  <div class="eyebrow">A LITTLE SURPRISE • 2027</div>
+  <h1>سنة جديدة...<br><span>وحكاية تستاهل تتفتكر</span></h1>
+  <div class="line"></div>
+  <p>في حاجات بسيطة بتفضل ليها ذكرى كبيرة...<br>وده مكان صغير علشان يجمع شوية لحظات حلوة.</p>
+  <button class="main-btn" onclick="showPage('message')">افتحي المفاجأة</button>
+ </div>
+</section>
+
+<section class="page" id="message">
+ <div class="page-inner">
+  <h2>كلمتين مع بداية سنة جديدة</h2>
+  <div class="message">
+   <h3>إلى ريتاج ❤️</h3>
+   <p>مع بداية سنة جديدة، حبيت أعمل حاجة مختلفة وأجمع هنا شوية تفاصيل وذكريات تستاهل تفضل موجودة. أتمنى تكون السنة الجديدة مليانة أيام حلوة وراحة ونجاحات، وتكون بداية لحاجات أجمل كتير.</p>
+   <p>كل سنة وإنتِ بخير، ويا رب تفضلي دايمًا محاطة بكل حاجة بتفرّح قلبك.</p>
+   <div class="line"></div><h3>— كامل</h3>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="counterPage">
+ <div class="page-inner">
+  <h2>من أول يوم كلام</h2><p>14 ديسمبر 2025</p>
+  <div class="counter">
+   <div class="box"><strong id="days">00</strong><small>يوم</small></div>
+   <div class="box"><strong id="hours">00</strong><small>ساعة</small></div>
+   <div class="box"><strong id="minutes">00</strong><small>دقيقة</small></div>
+   <div class="box"><strong id="seconds">00</strong><small>ثانية</small></div>
+  </div>
+  <p style="margin-top:25px">وكل يوم بيضيف ذكرى جديدة للحكاية.</p>
+ </div>
+</section>
+
+<section class="page cinema-page" id="cinema">
+ <div class="page-inner">
+  <div class="cinema-heading"><h2>شريط ذكرياتنا 🎞</h2><p>كل صورة وكل فيديو... لحظة تستاهل تتشاف تاني.</p></div>
+  <div class="film-stage">
+   <div class="film-strip top" id="filmTop"></div>
+   <div class="film-frame" id="filmFrame"><div class="film-placeholder"><span>🎞</span><small>هنا هتظهر أول ذكرى</small></div></div>
+   <div class="film-strip bottom" id="filmBottom"></div>
+  </div>
+  <div class="film-caption" id="filmCaption">ذكرياتنا</div>
+  <div class="film-count" id="filmCount">0 / 0</div>
+  <button class="main-btn" id="startFilm" onclick="startCinema()">ابدئي عرض الذكريات</button>
+  <div class="film-controls" id="filmControls" style="display:none">
+   <button onclick="previousMedia()">السابق</button><button onclick="nextMedia()">التالي</button>
+  </div>
+ </div>
+</section>
+
+<section class="page book-intro" id="bookIntro">
+ <div class="page-inner">
+  <h2>لسه في حكايات جوه الكتاب...</h2><p>كل صفحة جواها ذكرى، وكل ذكرى ليها حكاية.</p>
+  <div class="closed-book-wrap" onclick="openBook()">
+   <div class="closed-book"><div class="book-cover-content"><div class="ornament">✦</div><h2>Our Story</h2><div class="line"></div><p>حكايات وذكريات<br>لا تُنسى</p><div class="ornament" style="margin:20px 0 0">❦</div></div></div>
+  </div>
+  <div class="book-open-hint">اضغطي على الكتاب علشان تفتحيه</div><button class="main-btn" onclick="openBook()">افتحي الكتاب</button>
+ </div>
+</section>
+
+<section class="page album-page-screen" id="album">
+ <div class="page-inner">
+  <div class="album-heading"><h2>ألبوم ذكرياتنا</h2><p>قلّبي الصفحات واكتشفي كل ذكرى.</p></div>
+  <div class="album-scene"><div class="album-shadow"></div><div class="album-book">
+   <div class="album-sheet" id="leftSheet"></div><div class="album-sheet" id="rightSheet"></div><div class="album-spine"></div>
+  </div></div>
+  <div class="album-controls"><button id="albumPrev" onclick="changeAlbum(-1)">الصفحة السابقة</button><button id="albumNext" onclick="changeAlbum(1)">الصفحة التالية</button></div>
+  <div class="album-page-number" id="albumPageNumber"></div>
+ </div>
+</section>
+
+<div class="album-viewer" id="albumViewer" onclick="closeViewer(event)">
+ <div class="viewer-content"><img id="viewerImage" src="" alt="ذكرى"><div class="viewer-caption" id="viewerCaption"></div><button class="close-btn" onclick="closeViewer()">إغلاق</button></div>
+</div>
+
+<section class="page map-page" id="mapPage">
+ <div class="page-inner">
+  <h2>خريطة حكايتنا</h2><p>كل نجمة ليها حكاية... اضغطي عليها واكتشفيها.</p>
+  <div class="space-map">
+   <div class="space-star" style="top:17%;right:20%" onclick="showMemory(0)"></div><div class="space-label" style="top:24%;right:20%">البداية</div>
+   <div class="space-star" style="top:37%;right:67%" onclick="showMemory(1)"></div><div class="space-label" style="top:44%;right:67%">ذكرى مميزة</div>
+   <div class="space-star" style="top:68%;right:34%" onclick="showMemory(2)"></div><div class="space-label" style="top:75%;right:34%">تفاصيلنا</div>
+   <div class="space-star" style="top:24%;right:80%" onclick="showMemory(3)"></div><div class="space-label" style="top:31%;right:80%">سنة جديدة</div>
+   <div class="space-star" style="top:72%;right:78%" onclick="showMemory(4)"></div><div class="space-label" style="top:79%;right:78%">المستقبل</div>
+  </div>
+  <div class="map-detail" id="mapDetail">اختاري نجمة من الخريطة علشان تكتشفي الحكاية اللي وراها.</div>
+ </div>
+</section>
+
+<section class="page" id="heartsPage">
+ <div class="page-inner"><h2>اختاري قلبك ❤️</h2><p>كل قلب مخبي جواه رسالة... اختاري أي قلب.</p>
+  <div class="hearts-grid">
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">❤️</span><span>القلب الأول</span><div class="heart-message">وجودك بيخلي للتفاصيل الصغيرة معنى أجمل.</div></div>
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">💗</span><span>القلب الثاني</span><div class="heart-message">ابتسامتك من الحاجات اللي تستاهل الدنيا كلها.</div></div>
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">💖</span><span>القلب الثالث</span><div class="heart-message">أتمنى تفضلي دايمًا محاطة بالحب والفرحة.</div></div>
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">💕</span><span>القلب الرابع</span><div class="heart-message">في ناس بتسيب أثر جميل مهما عدى الوقت.</div></div>
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">💘</span><span>القلب الخامس</span><div class="heart-message">كل أمنياتي ليكي إنك تحققي كل اللي بتحلمي بيه.</div></div>
+   <div class="heart-card" onclick="openHeart(this)"><span class="heart-icon">💝</span><span>القلب السادس</span><div class="heart-message">ودي رسالة مخصوص: كل سنة وإنتِ بخير يا ريتاج.</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="letterPage">
+ <div class="page-inner"><h2>رسائل لم تُفتح بعد</h2><p class="letter-hint">كل ظرف جواه رسالة مختلفة... اختاري ظرف وافتحيه.</p>
+  <div class="letters">
+   <button class="letter-envelope" onclick="openLetter(0)"><span>إلى ذكرى جميلة</span><b>✉</b></button>
+   <button class="letter-envelope" onclick="openLetter(1)"><span>إلى الأيام القادمة</span><b>✉</b></button>
+   <button class="letter-envelope" onclick="openLetter(2)"><span>إلى شخص مميز</span><b>✉</b></button>
+  </div>
+  <div class="letter-modal" id="letterModal" onclick="closeLetterOutside(event)">
+   <article class="letter-paper"><button class="letter-close" onclick="closeLetter()">×</button><div class="letter-tiny">رسالة خاصة</div><h3 id="letterTitle"></h3><p id="letterText"></p><h3 style="margin-top:20px">— كامل</h3></article>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="wishesPage">
+ <div class="page-inner"><h2>3 أمنيات للسنة الجديدة</h2><p>أمنيات من القلب لبداية سنة أجمل.</p>
+  <div class="wishes"><div class="wish"><span>🌙</span>راحة بال وأيام هادية</div><div class="wish"><span>✨</span>نجاح وتحقيق أحلام</div><div class="wish"><span>🌷</span>فرحة في كل خطوة جاية</div></div>
+ </div>
+</section>
+
+<section class="page end-page" id="endPage">
+ <div class="page-inner"><h2>كل سنة وإنتِ بخير يا ريتاج ✨</h2><p>أتمنى تكون 2027 سنة مليانة حاجات حلوة ونجاحات وأيام تستاهل تتحكي.</p>
+  <button class="main-btn" onclick="bigSurprise()">المفاجأة الكبرى ✨</button><h3 style="color:#d9b978;margin-top:30px">— كامل</h3><p style="margin-top:35px;color:#777f92;font-size:12px">Our Story • 2027 ❤️</p>
+ </div>
+</section>
+
+<div class="page-nav"><button id="prevPage" onclick="navigate(-1)">السابق</button><button id="nextPage" onclick="navigate(1)">التالي</button></div>
+<div class="surprise" id="surprise"><div class="surprise-card" style="max-height:85vh;overflow-y:auto;text-align:center"><div style="font-size:45px">✨</div><h2>رسالة من القلب إلى ريتاج</h2><div class="line"></div><p style="max-height:58vh;overflow-y:auto;text-align:right;white-space:pre-line;line-height:2.2;padding:0 5px">كل سنه وانتي طيبه يا حبيبتي كل سنه وانا ليكي وانتي ليا كل سنه واحنا مع بعض كل سنه وانتي بتحلوي ف عيني اكتر و اكتر كل سنه وانتي عيوني و عمري و روحي و كل حياتي و بقيتي حاجه كبيره فعلا ف حياتي مشوفتش زيك ولا هشوف زيك ولا عمري حبيت قد ما حبيتك يا نور عيني انتي اغلي حاجه ف حياتي  و اجمل واحده عرفتها كمان انتي لو تعرفي انا بحبك قد اي ي روجييييي انا محبتش قدك ربنا يخليكي ليا ي بطتي
+و دي يعتبر تاني سنه نبداها مع بعض ياريت تكون سنه حلوه زي الي قبلها ي عيوني و أن شاء الله واحنا مع بعض و بحبك اوي
+طب تعرفي انا حبيتك لي حبيتك عشان قصيره 😂
+مش قصيره بس بصراحه بس دي اول حاجه لفتت نظري ليكي ده غير عيونك و جمالك بسم الله ما شاء الله سحرتيتي بجد 😂
+بس ما كلمتك عرفت انك مش قصيره و جميله و بس لقيتك حنينه عليا و حنينه ف معاملتك معايا و لقيتك بتديني حب كبير اوي ده غير انك وثقتي فيا ثقه عمياء بجد ده الي مخليني متمسك بيكي و مهما حصل مبينا هنتعاتب و نموت بعض بس احنا ل بعض احنا مش لحد غير أننا بكون ل. بعض أن شاء الله و برضه لقيتك واحده بتسمع كلامي و بتقدرني و بتحترمني ف. غيابي و اتغيرت عشاني و غيرت من نفسها كتير اوي عشاني دي حاجه كبيره اوي بجد ب النسبالي و بجد انتي غيرتيني انا واحد بزهق بسرعه اصلا بس معاكي انا كل يوم فيه جديد كل يوم بحبك اكتر كل يوم بكون متحمس اني اكلمك بقيت بنام عشان انتي نمتي و بصحي عشان انتي صحيتي و عشان اكلمك و عديتي ليا كتير اوي استحملتي كتير و برغم كل ده خليتك معايا و جنبي عشان انتي عارفه انا من غيرك انا عامل ازاي وانتي عارفه اني معاكي بكون اسعد انسان ف الدنيا عمتا وانا محبتش قدك انا كنت بحبك و معجب بيكي اوي بس انتي خليتيني احبك اوي و خليتيني احاول عشانك احاول بدل المره كذا مره عشان مكنتش عاوز اضيعك من ايدي مكنش هاين عليا انك تكوني لغيري و يارب متكونيش لحد غيري يارب ي رتوجي
+و عاوز افكرك أن احنا بقالنا سنه و كان يوم بنتكلم و عدي علينا  واحنا مع بعض اكتر من سنه و كنت عاوز ابعتلك هابي ماسدج يوم 14 بس قولت نخليها هي و راس السنه مره واحده ف بصراحه كانت سنه حلوه اوي واحنا مع بعض احلا سنه ف حياتي عشنا مع بعض فيها ايام حلوه و ايام وحشه و الايام الوحشه الي كانت معاكي احلي مليار مره من لحظه مع غيرك و نزلنا مع بعض كتير و اول واحده امسك أيدها و اول واحده أبوسها اول واحده اعيش معاها اللحظات دي احلا لحظات ف عمري و برضه عدي علينا ايام وحشه من خناقاتنا و غيرها بس برضه كانت ايام حلوه طول ما انتي معايا و عدي عليا سنه و 4 شهور وانا بحبك و عمري ف يوم ما زهقت منك عمري ف يوم ما فكرت اكلم حد غيرك عمري ف يوم من الايام دي كلها معداش يوم واحد من غير ما افكر فيكي بقيت احس أن حياتي متوقفه عليكي وده فعلا بقيت بحسك امي و اختي و صحبتي و حبيبتي و حياتي كلها و عمري كلها انتي عيوني الي بشوف بيها ي روحي انتي كل حاجه ف حياتي و اغلي واحده ف حياتي
+و برضه عايز اعرفك أن مهما عيني شافت ف عمري ما شوفت غيرك يا عيوني مشوفتش زيك كده كده اصلا ولا عمري هشوف و عاوزك تفتكريلي دايما الحلو الي بينا مش عاوزك ف يوم مهما حصل تفتكري اي حاجه وحشه عملتها معاكي من سوء ظن و غيره بس ربنا يخليكي ليا و خلي بالك انا كل مره بتخانق معاكي فيكي إذ كان عشان لبسك علي طرحتك أو تصرفك ف كل ده عشان مش عاوز اشوف فيكي حاجه غلط او مش عاوز حد يقول عليكي كلمه وحشه و اكيد انتي فاهمه انتي خايف عليكي و مهما قعدت اوصف من هنا ل بكره مش هتعرفي انا بخاف عليكي قد اي يمكن بخاف عليكي من الهوا بس حقي بصراحه الي يكون معاه حاجه حلوه اليومين دول لازم يحافظ عليها وانتي اغلي و اجمل حاجه ف حياتي ف هفضل طول عمري ماسك فيكي ي ايدي و اسناني لحد اخر نفس فيا ي عيوني و عمري ما هقبل تكوني ب غيري أو اشوفك كده مع حد غيري
+و ربنا يخليكي ليا و بحبك اوي اوي اوي اوي اوي اوي اوي يا ريتاج والله و كل سنه وانتي طيبه و كل سنه وانتي عيوني و عمري و حب حياتي و ربنا يخليها سنه حلوه عليكي يا روجي و تحققي كل الي بتتمنيه و احنا مع بعض ي حبيبتي أن شاء الله و بحبك اوي. 😍😍😍😍😍♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️😍😍😍</p><div style="font-size:30px;margin-top:20px">🌟 ❤️ 🌟</div><h3 style="color:#d9b978;margin-top:20px">من كامل</h3><button class="close-btn" onclick="closeSurprise()">إغلاق</button></div></div>
+<div class="fireworks" id="fireworks"></div>
+
+<script>
+/* ترتيب صفحات الموقع */
+const pageIds=["home","message","counterPage","cinema","bookIntro","album","mapPage","heartsPage","letterPage","wishesPage","endPage"];
+let currentPage=0;
+function showPage(id){
+ const index=pageIds.indexOf(id);if(index<0)return;currentPage=index;
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ document.getElementById(id).classList.add("active");
+ document.getElementById("prevPage").disabled=index===0;
+ document.getElementById("nextPage").disabled=index===pageIds.length-1;
+ document.getElementById("pageNumber").textContent=String(index+1).padStart(2,"0")+" / "+pageIds.length;
+ document.getElementById("progressFill").style.width=((index+1)/pageIds.length*100)+"%";
+ document.getElementById(id).scrollTop=0;
+}
+function navigate(direction){const next=currentPage+direction;if(next<0||next>=pageIds.length)return;showPage(pageIds[next]);}
+
+/* العداد */
+const startDate=new Date("2025-12-14T00:00:00");
+function updateCounter(){
+ const diff=Math.max(0,Date.now()-startDate.getTime());
+ document.getElementById("days").textContent=Math.floor(diff/86400000);
+ document.getElementById("hours").textContent=Math.floor(diff%86400000/3600000);
+ document.getElementById("minutes").textContent=Math.floor(diff%3600000/60000);
+ document.getElementById("seconds").textContent=Math.floor(diff%60000/1000);
+}
+updateCounter();setInterval(updateCounter,1000);
+
+/* روابط ملفات GitHub */
+const MEDIA_BASE="https://raw.githubusercontent.com/amr882010/our-storyyyy/main/";
+
+/* شريط الذكريات: 8 صور ثم الفيديو */
+const mediaItems=[
+ {type:"image",src:MEDIA_BASE+"photo1.jpg",caption:"أول ذكرى"},
+ {type:"image",src:MEDIA_BASE+"photo2.jpg",caption:"لحظة حلوة"},
+ {type:"image",src:MEDIA_BASE+"photo3.jpg",caption:"يوم مميز"},
+ {type:"image",src:MEDIA_BASE+"photo4.jpg",caption:"تفاصيل مش بتتنسي"},
+ {type:"image",src:MEDIA_BASE+"photo5.jpg",caption:"حكاية تانية"},
+ {type:"image",src:MEDIA_BASE+"photo6.jpg",caption:"لحظة مختلفة"},
+ {type:"image",src:MEDIA_BASE+"photo7.jpg",caption:"ذكرى جديدة"},
+ {type:"image",src:MEDIA_BASE+"photo8.jpg",caption:"لحظة جميلة"},
+ {type:"video",src:MEDIA_BASE+"video1.mp4",caption:"فيديو ذكرياتنا"}
+];
+let mediaIndex=0;let cinemaStarted=false;
+function makeFilmHoles(){
+ ["filmTop","filmBottom"].forEach(id=>{const strip=document.getElementById(id);for(let i=0;i<24;i++){const hole=document.createElement("div");hole.className="film-hole";strip.appendChild(hole);}});
+}
+makeFilmHoles();
+function startCinema(){cinemaStarted=true;mediaIndex=0;document.getElementById("startFilm").style.display="none";document.getElementById("filmControls").style.display="flex";showMedia();}
+function showMedia(){
+ const item=mediaItems[mediaIndex];const frame=document.getElementById("filmFrame");frame.innerHTML="";
+ if(item.type==="image"){
+  const img=document.createElement("img");img.src=item.src;img.alt=item.caption;img.onerror=()=>{frame.innerHTML='<div class="film-placeholder"><span>⚠</span><small>تعذر تحميل الصورة — راجع رابط الملف</small></div>';};frame.appendChild(img);
+ }else if(item.type==="video"){
+  const video=document.createElement("video");video.src=item.src;video.controls=true;video.playsInline=true;video.preload="metadata";frame.appendChild(video);
+ }else{
+  const placeholder=document.createElement("div");placeholder.className="film-placeholder";const icon=document.createElement("span");icon.textContent="🎞";const caption=document.createElement("small");caption.textContent=item.caption;placeholder.append(icon,caption);frame.appendChild(placeholder);
+ }
+ document.getElementById("filmCaption").textContent=item.caption;
+ document.getElementById("filmCount").textContent=(mediaIndex+1)+" / "+mediaItems.length;
+}
+function nextMedia(){if(!cinemaStarted)return;if(mediaIndex<mediaItems.length-1){mediaIndex++;showMedia();}else showPage("bookIntro");}
+function previousMedia(){if(mediaIndex>0){mediaIndex--;showMedia();}}
+
+/* فتح الكتاب والألبوم */
+function openBook(){albumSpread=0;renderAlbum();showPage("album");}
+const albumSpreads=[
+ {left:{title:"حكاياتنا الجميلة",photos:[["photo1.jpg","أول ذكرى"],["photo2.jpg","لحظة حلوة"]],note:"بعض اللحظات تستحق أن تبقى..."},
+  right:{title:"تفاصيل من القلب",photos:[["photo3.jpg","يوم مميز"],["photo4.jpg","ذكرى لا تنسى"]],note:"كل صورة وراها حكاية جميلة."}},
+ {left:{title:"أيام حلوة",photos:[["photo5.jpg","حكاية تانية"],["photo6.jpg","لحظة مختلفة"]],note:"التفاصيل الصغيرة هي اللي بتفضل."},
+  right:{title:"ذكرياتنا",photos:[["photo7.jpg","ذكرى جديدة"],["photo8.jpg","لحظة جميلة"]],note:"وكل صفحة لسه فيها مكان لذكرى."}}
+];
+let albumSpread=0;
+function renderSheet(data){
+ let html="<h3>"+data.title+"</h3>";
+ data.photos.forEach(photo=>{
+  const imageURL=MEDIA_BASE+photo[0];
+  html+=`<div class="album-photo" onclick="openAlbumPhoto('${imageURL}','${photo[1]}')"><img src="${imageURL}" alt="${photo[1]}" loading="lazy" onerror="this.style.display='none'"><div class="album-caption">${photo[1]}</div></div>`;
+ });
+ html+=`<div class="album-note">${data.note}</div><div class="album-date">OUR STORY • 2027</div>`;
+ return html;
+}
+function renderAlbum(){
+ const spread=albumSpreads[albumSpread];
+ document.getElementById("leftSheet").innerHTML=renderSheet(spread.left);
+ document.getElementById("rightSheet").innerHTML=renderSheet(spread.right);
+ document.getElementById("albumPrev").disabled=albumSpread===0;
+ document.getElementById("albumNext").disabled=albumSpread===albumSpreads.length-1;
+ document.getElementById("albumPageNumber").textContent="الصفحة "+(albumSpread*2+1)+" و "+(albumSpread*2+2);
+}
+function changeAlbum(direction){
+ const next=albumSpread+direction;if(next<0||next>=albumSpreads.length)return;
+ const book=document.querySelector(".album-book");
+ book.style.transition="transform .25s,opacity .25s";book.style.opacity=".2";
+ book.style.transform="rotateY("+(direction>0?"-8deg":"8deg")+")";
+ setTimeout(()=>{albumSpread=next;renderAlbum();book.style.opacity="1";book.style.transform="rotateY(0deg)";},250);
+}
+
+/* عارض الصور */
+function openAlbumPhoto(src,caption){
+ document.getElementById("viewerImage").src=src;
+ document.getElementById("viewerCaption").textContent=caption;
+ document.getElementById("albumViewer").classList.add("active");
+}
+function closeViewer(event){
+ if(event&&event.target.closest(".viewer-content")&&!event.target.classList.contains("close-btn"))return;
+ document.getElementById("albumViewer").classList.remove("active");
+ document.getElementById("viewerImage").src="";
+}
+
+/* خريطة النجوم */
+const memories=[
+ "هنا بدأت أول صفحة في الحكاية... يوم 14 ديسمبر 2025 بقى ليه ذكرى خاصة.",
+ "في لحظات صغيرة بتعدي عادي، لكن بتفضل جوانا وقت طويل.",
+ "ساعات أجمل الذكريات بتكون في أبسط التفاصيل.",
+ "صفحة جديدة وأمنيات كتير مع بداية سنة 2027.",
+ "ولسه قدامنا سماء واسعة مليانة أحلام وأمنيات."
+];
+function showMemory(index){document.getElementById("mapDetail").textContent=memories[index];}
+function openHeart(card){card.classList.toggle("opened");}
+
+/* الرسائل */
+const letters=[
+ ["إلى ذكرى جميلة","في ذكريات بتعدي بسرعة، وذكريات بتفضل عايشة في تفاصيلنا الصغيرة."],
+ ["إلى الأيام القادمة","يا رب تكون الأيام الجاية أهدى وأجمل، وفيها بدايات تستحق الحماس."],
+ ["إلى شخص مميز","وجود بعض الأشخاص بيضيف للحكاية لون مختلف، وبيخلّي التفاصيل أبسط وأحلى."]
+];
+function openLetter(index){document.getElementById("letterTitle").textContent=letters[index][0];document.getElementById("letterText").textContent=letters[index][1];document.getElementById("letterModal").classList.add("show");}
+function closeLetter(){document.getElementById("letterModal").classList.remove("show");}
+function closeLetterOutside(event){if(event.target.id==="letterModal")closeLetter();}
+
+/* المفاجأة الكبرى */
+function bigSurprise(){document.getElementById("surprise").classList.add("active");launchFireworks();}
+function closeSurprise(){document.getElementById("surprise").classList.remove("active");}
+function launchFireworks(){
+ const layer=document.getElementById("fireworks");layer.innerHTML="";
+ for(let j=0;j<9;j++){
+  const cx=10+Math.random()*80;const cy=10+Math.random()*70;
+  for(let i=0;i<24;i++){
+   const angle=Math.PI*2*i/24;const distance=50+Math.random()*100;
+   const spark=document.createElement("i");spark.className="spark";spark.style.left=cx+"%";spark.style.top=cy+"%";
+   spark.style.setProperty("--x",Math.cos(angle)*distance+"px");spark.style.setProperty("--y",Math.sin(angle)*distance+"px");layer.appendChild(spark);
+  }
+ }
+ setTimeout(()=>layer.innerHTML="",1800);
+}
+showPage("home");
+</script>
+</body>
+</html>
